@@ -10,7 +10,7 @@ PHP, Postgres, Nginx, Node & Redis.
 
 #### CURRENT SETUP
 
-A working model of all the 3 tiers UTS is setup in AWS
+A working model of all the 3 tiers are setup in UTS in AWS.
  
 TAP & ATHANOR images are deployed using ECS. While Acawriter images are dockersied and run into a single EC2 instance.
 
