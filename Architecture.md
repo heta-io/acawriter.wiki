@@ -35,7 +35,7 @@ All the three components use load balancers to enable scaling and port forwardin
 #### Pilot testing conducted in UTS:`April 2018`
 
 The test was conducted on **approx 30 students** using Acawriter at once. There were around 4/5 such sessions conducted over a span of one week.
-Athanor and TAP was installed on c5.xlarge Linux AMI images. Acawriter was installed on t2.xlarge Linux AMI image. 6 Athnor-server instances of the size c5.xlarge, 4 TAP instances of c5.xlarge and 1 Acawriter instance of the size t2.xlarge were used for the pilot to run successfully on the day.
+Athanor and TAP installed on c5.xlarge Linux AMI images. Acawriter installed on t2.xlarge Linux AMI image. 6 Athnor-server instances of the size c5.xlarge, 4 TAP instances of c5.xlarge and 1 Acawriter instance of the size t2.xlarge were used for the pilot to run successfully on the day.
 Initially TAP and athanor servers were set to automatically scale via the load balancer.
 
 _Some of the inferences from the pilot:_
