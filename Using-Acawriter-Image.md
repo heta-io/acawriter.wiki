@@ -56,7 +56,7 @@ Once docker is up and running the project root is `/var/www`
 
 * socket.io is listening on port 3000 so ensure port 3000 is open in the AWS security group.
 
-* Acawriter requires TAP (https://github.com/heta-io/tap) & Athanor-server (https://github.com/heta-io/athanor-server) running. Get the Endpoint for TAP and edit .env file to start referencing the endpoint.
+* Acawriter requires TAP (https://github.com/heta-io/tap) & Athanor-server (https://github.com/heta-io/athanor-server) running. Get the TAP endpoint and edit .env file to start referencing the endpoint.
 
 * The default images comes with pre-configured user to login to acawriter.
 
