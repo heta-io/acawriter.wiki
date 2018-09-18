@@ -52,7 +52,11 @@ Once docker is up and running the project root is `/var/www`
 
 ## Using Acawriter: 
 
-* Map the IP of the EC2 to DNS  and acawriter should be up and running
+* Map the IP of the EC2 to DNS and acawriter should be up and running.
+
+* socket.io is listening on port 3000 so ensure port 3000 is open in the AWS security group.
+
+* Acawriter requires TAP (https://github.com/heta-io/tap) & Athanor-server (https://github.com/heta-io/athanor-server) running. Get the Endpoint for TAP and edit .env file to start referencing the endpoint.
 
 * The default images comes with pre-configured user to login to acawriter.
 
@@ -61,6 +65,7 @@ Once docker is up and running the project root is `/var/www`
 * Please update the password directly into the users table or run it via the php artisan seeder
 
 _Please note assignments etc are mapped to user id 1 so should you delete the default user please ensure you update the assignment table with the new user_id. Foreign key constraints have been deliberately released to allow end users to change the users._ 
+
 
 
 ------------
