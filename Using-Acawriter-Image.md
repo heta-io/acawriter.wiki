@@ -15,7 +15,7 @@ _Docker images comes with pre-configured postgresql with a dummy account and all
 
 _run it with postgres if you wish to install postgres within the same ec2) alternative remove postgresql if you have your database on RDS_
 
-* Check status of docker:
+* Check status:
 
 `docker-compose ps`
 
